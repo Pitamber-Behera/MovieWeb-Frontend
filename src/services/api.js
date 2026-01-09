@@ -39,5 +39,6 @@ export const getMoviesByRegion = async (language = "en", page = 1) => {
     `${BASE_URL}/discover/movie?api_key=${API_KEY}&with_original_language=${language}&page=${page}`
   );
   const data = await response.json();
+  console.log(data+"+++++++++++++++++");
   return data;
 };
